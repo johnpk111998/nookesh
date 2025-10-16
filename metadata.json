@@ -1,0 +1,5 @@
+{
+  "name": "TimeMate",
+  "description": "A web application for college students to manage their class timetables, receive smart notifications, and store/share study notes, featuring AI-powered suggestions.",
+  "requestFramePermissions": []
+}
